@@ -14,7 +14,7 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [MSC Search API](#msc-search-api) | `/v2/msc/search` | 2 | Search MSC sailings on the country sites. locale selects the market. An empty query opens that market's search. A full URL must stay on the same host and on /search. |
+| [MSC Search API](#msc-search-api) | `/v2/msc/search` | 200 | Search MSC sailings on the country sites. locale selects the market. An empty query opens that market's search. A full URL must stay on the same host and on /search. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Search MSC sailings on the country sites. locale selects the market. An empty query opens that market's search. A full URL must stay on the same host and on /search.
 
-`GET | POST https://api.piloterr.com/v2/msc/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/msc/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -241,7 +241,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/msc/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/msc/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the MSC Cruises API return?
 
